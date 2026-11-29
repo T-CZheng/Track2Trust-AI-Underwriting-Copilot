@@ -33,6 +33,7 @@ Unlike standalone chatbots, Track2Trust chains four specialized LLM widgets on *
 3. GDEX Logistics Verification (25 pts): Validates real trade fulfilment (99.17% delivery success across 121 parcels) to eliminate fake-order fraud and identifies shipping cost optimizations (RM102.20/month savings via volume       rates and East Malaysia surcharge isolation).
 
 4. Stress-Tested Debt Service Coverage Ratio (15 pts): Simulates a worst-case 0% cash-sales scenario to ensure digital inflows alone cover monthly loan instalments (3.63x DSCR).
+```
 
 ---
 
