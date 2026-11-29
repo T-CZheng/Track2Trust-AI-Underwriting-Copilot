@@ -67,3 +67,8 @@ To eliminate LLM arithmetic hallucinations, we conducted structured benchmark te
 • Current MVP: AWS PartyRock (Prompt Chaining, Multi-Modal Document Parsing, Structured JSON/Markdown Generation) — estimated compute cost of ~RM0.015 per evaluation (~RM150/day for 10,000 SMEs).
 
 • Phase 2 Production Roadmap: Migration to Amazon Bedrock, Amazon Textract, and Kiro for direct API integration into the GDEX Merchant Portal.
+
+---
+
+## Team UltraRanger (UTAR Kampar)
+**Tan Chong Zheng**, Ho Jin Xuan, Oi Wai Kent, Yeoh Yi Heng, Yim Kar Chun
