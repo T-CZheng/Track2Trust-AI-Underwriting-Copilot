@@ -55,7 +55,7 @@ V2 Final MVP,  4-stage @ widget chain + PDF fusion + step-by-step math breakdown
 
 • Hallucination & Error Guardrails: Enforces explicit step-by-step arithmetic and triggers a mandatory "Please Confirm" Pre-Submission Audit Checklist whenever cash discrepancies appear.
 
-• Human-in-the-Loop (HITL) Financial Control: Outputs an indicative advisory score (explicitly non-CCRIS); human officers retain final approval authority, and loan funds are structured for direct disbursement to the equipment      supplier to prevent diversion.
+• Human-in-the-Loop (HITL) Financial Control: Outputs an indicative advisory score (explicitly non-CCRIS); human officers retain final approval authority, and loan funds are structured for direct disbursement to the          equipment supplier to prevent diversion.
 
 • Digital Inclusion: Supports English, Bahasa Melayu, and Mandarin in plain, jargon-free language (<120 words) for mobile readability, plus advisor-assisted intake for non-smartphone merchants.
 
