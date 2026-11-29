@@ -42,12 +42,14 @@ Unlike standalone chatbots, Track2Trust chains four specialized LLM widgets on *
 
 ---
 
-## **4. Iterative Prompt Engineering & Validation (V1 → V2)**
+## 4. Iterative Prompt Engineering & Validation (V1 → V2)
 
-Iteration,     Prompt & Workflow Architecture,                                     Issues Identified,                                                                          Measurable Result
-V1 Baseline,   Single-step prompt on raw text logs only,                           Missed hidden utility/platform fees; 0.01% rounding drift; lacked PDF verification,         ~70% reconciliation accuracy
-V2 Final MVP,  4-stage @ widget chain + PDF fusion + step-by-step math breakdown,  Zero arithmetic drift; added 3.63x zero-cash stress test; capped coach replies <120 words,  100% accuracy (Score: 84/100 Low Risk)
+To eliminate LLM arithmetic hallucinations, we conducted structured benchmark testing and a **3-peer blind test** with UTAR Computer Science classmates:
 
+| Iteration | Prompt & Workflow Architecture | Issues Identified | Measurable Result |
+| :--- | :--- | :--- | :--- |
+| **V1 Baseline** | Single-step prompt on raw text logs only | Missed hidden utility/platform fees; 0.01% rounding drift; lacked PDF verification | ~70% reconciliation accuracy |
+| **V2 Final MVP** | 4-stage `@` widget chain + PDF fusion + step-by-step math breakdown | Zero arithmetic drift; added 3.63x zero-cash stress test; capped coach replies `<120 words` | **100% accuracy (Score: 84/100 Low Risk)** |
 ---
 
 ## **5. Responsible AI & Governance**
